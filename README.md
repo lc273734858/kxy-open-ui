@@ -1,6 +1,6 @@
 **严肃声明：现在、未来都不会有商业版本，所有代码全部开源!！**
 
-基于芋道二次开发实现的Python+FastApi做为后端的开源后台管理系统，基于 [RuoYi-Vue-Plus](https://gitee.com/y_project/RuoYi-Vue-Plus) 改造。
+基于芋道二次开发实现的Python+FastApi做为后端的开源后台管理系统，基于 RuoYi-Vue-Plus 改造。
 
 性能媲美Java，但是开发效率极高，特别适合中小企业使用
 
